@@ -1,5 +1,73 @@
 # otp-mesh — 700 mil processos supervisionados, medidos num notebook
 
+<!-- APRESENTACAO: gerado por p12-toolbelt/lua/apresenta.lua -->
+
+## Sobre este repositório
+
+Este é **um de catorze repositórios** de um portfólio cuja finalidade é demonstrar
+domínio do **maior número possível de linguagens de programação** — hoje
+**102 linguagens distintas**, e cada uma **verificada por execução**, não
+por aparecer numa lista.
+
+O que isso quer dizer, concretamente: nenhuma linguagem entra na contagem
+por ter um arquivo no repositório. Ela entra quando existe uma suíte que a
+**roda** e compara o resultado com uma referência independente — e quando
+essa suíte passa na integração contínua, numa máquina limpa. São
+**121 de 132** itens feitos no conjunto.
+
+O índice — o plano dos catorze projetos, o ambiente completo e a contagem
+auditável — está em
+**[poliglota](https://github.com/Brunowdgaster/poliglota)**.
+
+### As oito linguagens deste projeto
+
+- **Clojure**
+- **Elixir**
+- **Erlang**
+- **Gleam**
+- **Go**
+- **HCL**
+- **Rust**
+- **Scala**
+
+### As ferramentas usadas, e por quê
+
+Concorrência de verdade, medida: **700 mil processos supervisionados**. O
+alicerce é a plataforma BEAM (`erlef/setup-beam`), que dá Erlang, Elixir e
+Gleam — três linguagens sobre a mesma máquina virtual, o que permite comparar
+*linguagem* sem trocar de *runtime*. Go entra pela ação oficial como o
+contraponto de modelo (goroutines e canais contra o modelo de atores), Rust e
+Java pelo seu, e o **OpenTofu** descreve a infraestrutura de forma declarativa
+— é a alternativa livre ao Terraform, e a escolha dela é deliberada.
+
+Nenhuma dessas ferramentas simula carga: o número de processos é **criado e
+contado** na máquina que roda a suíte.
+
+Toda ferramenta instalada para este portfólio está registrada no
+**[AMBIENTE.md](https://github.com/Brunowdgaster/poliglota/blob/main/AMBIENTE.md)**
+do índice — com versão, tamanho em disco, **o comando que a desinstala**
+e o motivo de ela existir. **Nada foi pago**: a regra declarada do
+portfólio é usar apenas o que é gratuito e sem cadastro.
+
+### Como foi desenvolvido
+
+A afirmação central deste repositório é um número, e número exige medição.
+A suíte sobe os processos, supervisiona, mata, observa o reinício e **conta**
+— então o `700 mil` do título não é citação de documentação, é o que a sua
+máquina reportou.
+
+É o maior README do portfólio (mais de 1700 linhas) porque concorrência é
+onde a intuição falha mais, e cada afirmação vem com o experimento que a
+sustenta.
+
+O método é o mesmo nos catorze repositórios: **a afirmação
+vem sempre com o comando que a verifica**. Quando uma ferramenta falta, a
+suíte diz `pulado` em vez de passar em silêncio — e a variável de
+ambiente **`P03_EXIGE=1`** transforma pulo em falha, que é o modo que a
+integração contínua usa. *Verde porque a ferramenta faltou* não é verde.
+
+<!-- FIM APRESENTACAO -->
+
 Núcleo de uma plataforma de presença em Elixir/OTP: um processo BEAM por
 conexão, registro particionado, contrapressão por descarte e uma árvore de
 supervisão que sobrevive a matar 30% das conexões de uma vez.
