@@ -4,10 +4,32 @@
 
 ## Sobre este repositório — **P03 de 14**
 
-Este é o **projeto P03 — `otp-mesh`**, o terceiro de **catorze** repositórios de um
-portfólio cuja finalidade é demonstrar domínio do **maior número possível
-de linguagens de programação** — hoje **102 linguagens distintas**, e cada
+### O que este projeto faz
+
+**Um servidor que atende muita gente ao mesmo tempo — e a pergunta é
+quanta.**
+
+Pense num aplicativo de mensagens onde todos veem quem está online. Cada
+pessoa conectada ocupa um pedacinho do servidor. A pergunta prática é: **quantas
+cabem antes de tudo cair?**
+
+A resposta aqui é **700 mil ao mesmo tempo, num notebook comum** — e o número
+não foi copiado de documentação: ele é criado e contado na máquina que roda o
+teste.
+
+A segunda pergunta é o que acontece quando as coisas dão errado. O teste
+**mata 30% das conexões de uma vez**, e o sistema tem de se reorganizar sozinho
+sem perder as outras.
+
+### Por que ele existe
+
+Este é o **projeto P03 — `otp-mesh`**, o terceiro de **catorze projetos** de um portfólio
+cuja finalidade é demonstrar domínio do **maior número possível de
+linguagens de programação** — hoje **102 linguagens distintas**, e cada
 uma **verificada por execução**, não por aparecer numa lista.
+
+São catorze projetos em **quinze repositórios**: o décimo quinto é o **índice**, que guarda o
+plano, o ambiente e a contagem do conjunto — e não é um projeto.
 
 O que isso quer dizer, concretamente: nenhuma linguagem entra na contagem
 por ter um arquivo no repositório. Ela entra quando existe uma suíte que a
